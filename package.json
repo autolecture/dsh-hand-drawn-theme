@@ -1,0 +1,30 @@
+{
+  "name": "@autolecture/dsh-hand-drawn-theme",
+  "version": "0.1.0",
+  "description": "A hand-drawn theme for DSH: paper colours, drawn icons, and a little film director who changes costume with the model you choose.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "AutoLecture",
+  "repository": { "type": "git", "url": "git+https://github.com/autolecture/dsh-hand-drawn-theme.git" },
+  "keywords": ["dsh", "dsh-plugin", "theme", "skin"],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "art/*.webp", "art/LICENSE.md", "locale/*.json"],
+  "scripts": { "test": "node --test \"test/*.test.js\"" },
+  "engines": { "node": ">=24", "dsh": ">=0.4.0-rc.1 <0.5.0" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
