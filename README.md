@@ -12,9 +12,9 @@ Paper colours, drawn icons, and a little film director who changes costume with 
 
 <div align="center">
 
-![The little film director in her own denim jacket](docs/autolecture-light.webp)
+![Her jacket and hat fly off, the new costume lands, and the page takes its colours](docs/changing.webp)
 
-**This is her.** Choose one of these models and she changes:
+**This is her.** She starts in her own denim jacket. Choose one of these models and she changes in front of you:
 
 </div>
 
