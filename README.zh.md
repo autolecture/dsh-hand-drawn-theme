@@ -10,13 +10,21 @@
 
 </div>
 
+<div align="center">
+
+![小导演穿着自己的牛仔外套](docs/autolecture-light.zh.webp)
+
+**这就是她。** 选下面这些模型，她就换衣服：
+
+</div>
+
 | Claude | DeepSeek |
 |:---:|:---:|
 | ![Claude 那套](docs/claude-light.zh.webp) | ![DeepSeek 那套](docs/deepseek-light.zh.webp) |
 | **ChatGPT** | **深色** |
 | ![ChatGPT 那套](docs/chatgpt-light.zh.webp) | ![深色下的 DeepSeek 那套](docs/deepseek-dark.zh.webp) |
 
-用别的模型时，她穿自己的牛仔外套。
+用别的模型时，她就穿自己的牛仔外套。
 
 ## 安装
 

@@ -10,13 +10,21 @@ Paper colours, drawn icons, and a little film director who changes costume with 
 
 </div>
 
+<div align="center">
+
+![The little film director in her own denim jacket](docs/autolecture-light.webp)
+
+**This is her.** Choose one of these models and she changes:
+
+</div>
+
 | Claude | DeepSeek |
 |:---:|:---:|
 | ![Claude costume](docs/claude-light.webp) | ![DeepSeek costume](docs/deepseek-light.webp) |
 | **ChatGPT** | **Dark mode** |
 | ![ChatGPT costume](docs/chatgpt-light.webp) | ![DeepSeek costume in dark mode](docs/deepseek-dark.webp) |
 
-With any other model she wears her own denim jacket.
+With any other model she keeps her own denim jacket.
 
 ## Install
 
